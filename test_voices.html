@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html><body>
+<script>
+  setTimeout(() => {
+    const voices = speechSynthesis.getVoices();
+    console.log(voices.map(v => `${v.name} (${v.lang})`));
+  }, 1000);
+</script>
+</body></html>
