@@ -1,4 +1,4 @@
-# Samarth OS
+# Samarth OS 
 
 Samarth OS is a personalized AI assistant interface powered by Gemini 3.6 Flash. It features an emotional, adaptable personality, voice interactions, and a clean futuristic UI.
 
